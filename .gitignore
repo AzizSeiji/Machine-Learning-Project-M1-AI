@@ -1,0 +1,6 @@
+# Teacher's course instructions - not part of our deliverable, do not publish
+Machine Learning Group Project Instructions (M1 IA).pdf
+
+__pycache__/
+*.log
+.ipynb_checkpoints/
