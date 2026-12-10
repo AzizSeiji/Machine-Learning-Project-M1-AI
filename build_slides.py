@@ -125,7 +125,9 @@ txt(s, 0.9, 1.35, 11.8, 2.2, "Topic 3 — Ensemble Techniques", size=44, bold=Tr
 txt(s, 0.9, 2.35, 11.8, 1.2, "Bagging: Random Forests & Extra Trees", size=40, bold=True, color=WHITE)
 txt(s, 0.9, 3.45, 11.5, 1.0,
     "“The wisdom of the crowd”: how averaging many unstable trees\nturns noise into stability", size=22, color=RGBColor(0xC9, 0xD6, 0xE8))
-txt(s, 0.9, 5.0, 11.5, 0.5, "Group members:  [add full names here]", size=18, color=WHITE)
+txt(s, 0.9, 4.9, 11.8, 0.9,
+    "Group members:  Abdelaziz Mouaici  ·  Zekhref Aimene\n"
+    "Hadj Djilani Abderahman  ·  Mohammed Hacene Youcef", size=18, color=WHITE)
 txt(s, 0.9, 6.15, 11.5, 0.5,
     "University Djilali Bounaama — Khemis Miliana  ·  Academic year 2026–2027  ·  10–12 min presentation",
     size=15, color=GREY)

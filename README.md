@@ -5,11 +5,10 @@ University Djilali Bounaama, Khemis Miliana · Academic year 2026–2027
 
 ## Group members
 
-> ⚠️ **TODO before submission — replace with your group's full names:**
-> 1. [Full name — Member 1]
-> 2. [Full name — Member 2]
-> 3. [Full name — Member 3]
-> 4. [Full name — Member 4]
+1. Abdelaziz Mouaici
+2. Zekhref Aimene
+3. Hadj Djilani Abderahman
+4. Mohammed Hacene Youcef
 
 ## Short summary of the concept
 
@@ -96,4 +95,4 @@ matters most when one feature dominates.
 
 - [x] Presentation slides (`.pptx`, 13 slides ≈ 10–12 min): `slides/T3_Bagging_RandomForests_ExtraTrees.pptx`
 - [x] Runnable implementation (`.ipynb` + `.py`, Colab/laptop-ready, no errors): `03_Bagging_RandomForest_ExtraTrees.ipynb`, `bagging_random_forest_demo.py`
-- [x] `README.md` (this file): title, summary, run instructions, citations — **add group member names above before submitting**
+- [x] `README.md` (this file): title, group members, summary, run instructions, citations
