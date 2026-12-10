@@ -1,6 +1,10 @@
 # Teacher's course instructions - not part of our deliverable, do not publish
 Machine Learning Group Project Instructions (M1 IA).pdf
 
+# Provided design template (source material) + plain-deck backup: keep repo lean
+slides/Black Purple and White Futuristic Deep Learning Presentation.pptx
+slides/archive/
+
 __pycache__/
 *.log
 .ipynb_checkpoints/
