@@ -99,8 +99,4 @@ Two things to know:
 4. Grinsztajn, L., Oyallon, E., & Varoquaux, G. (2022). *Why do tree-based models still outperform deep learning on tabular data?* NeurIPS 2022 Datasets and Benchmarks. https://arxiv.org/abs/2207.08815
 5. scikit-learn documentation — `RandomForestClassifier`, `ExtraTreesClassifier`, `BaggingClassifier`: https://scikit-learn.org/stable/modules/ensemble.html
 
-## Deliverables
 
-- Presentation: `slides/T3_Bagging_RandomForests_ExtraTrees.pptx`
-- Code: `03_Bagging_RandomForest_ExtraTrees.ipynb` and `bagging_random_forest_demo.py` (both run without errors on a laptop or in Colab)
-- This README: topic title, group members, summary, how to run the code, and references
