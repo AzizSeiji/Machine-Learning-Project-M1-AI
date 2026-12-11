@@ -5,7 +5,7 @@ Machine Learning Group Project (M1 IA) - University Djilali Bounaama, Khemis Mil
 Runnable companion to the presentation / notebook. Run:
     python bagging_random_forest_demo.py
 
-What it demonstrates (exactly the Topic 3 brief):
+Inside:
   1. A single unstable Decision Tree vs Bagging / Random Forest / Extra Trees
      on noisy data -> smoother decision boundaries, variance reduction.
   2. Bootstrap sampling and the ~63.2% unique / ~36.8% out-of-bag rule.
