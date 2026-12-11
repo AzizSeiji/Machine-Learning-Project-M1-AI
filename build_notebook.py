@@ -59,11 +59,13 @@ uniq = [len(np.unique(r)) / n for r in data]
 print(f"unique per sample: {[f'{u:.3f}' for u in uniq]}")
 print(f"mean unique = {np.mean(uniq):.3f}   mean OOB = {1-np.mean(uniq):.3f}   theory 1-e^-1 = {1-np.exp(-1):.3f}")
 
-fig, axes = plt.subplots(1, 3, figsize=(11, 3.2))
+fig, axes = plt.subplots(1, 3, figsize=(11, 3.6))
 for ax, row, u in zip(axes, data, uniq):
     ax.bar(np.arange(60), np.bincount(row, minlength=n)[:60], color="#4C78A8")
     ax.set_title(f"bootstrap sample\\n{u:.1%} unique"); ax.set_xlabel("row index (first 60)"); ax.set_ylabel("times drawn")
-fig.suptitle("Bootstrap sampling with replacement (n = 1,000)"); plt.show()
+fig.suptitle("Bootstrap sampling with replacement (n = 1,000)")
+fig.tight_layout(rect=[0, 0, 1, 0.90])  # reserve room so the suptitle never overlaps subplot titles
+plt.show()
 """)
 
 md("""## 2. Why one tree is unstable — and why averaging trees fixes it

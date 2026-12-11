@@ -76,7 +76,7 @@ def exp_bootstrap():
     print(f"  mean unique = {np.mean(uniq):.3f}   mean out-of-bag (OOB) = {oob:.3f}")
     print(f"  theory: 1 - (1 - 1/n)^n -> 1 - e^-1 = {1 - np.exp(-1):.3f}  (the ~36.8% rule)")
 
-    fig, axes = plt.subplots(1, 3, figsize=(11, 3.2))
+    fig, axes = plt.subplots(1, 3, figsize=(11, 3.6))
     x = np.arange(60)
     for ax, row, u in zip(axes, data, uniq):
         counts = np.bincount(row, minlength=n)[:60]
@@ -84,6 +84,7 @@ def exp_bootstrap():
         ax.set_title(f"bootstrap sample\n{u:.1%} unique")
         ax.set_xlabel("row index (first 60)"); ax.set_ylabel("times drawn")
     fig.suptitle("Bootstrap sampling with replacement (n = 1,000)")
+    fig.tight_layout(rect=[0, 0, 1, 0.90])  # reserve room so the suptitle never overlaps subplot titles
     save(fig, "fig_bootstrap.png")
 
 
